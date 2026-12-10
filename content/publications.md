@@ -18,6 +18,11 @@ title: "Publications"
 
 ## Working Papers & Work-in-Progress
 
+*   "Transient Themes in Equity Residual Returns: a Residual Stack, Generalized PCA and a Two-Speed Kalman Filter" (2026)  
+    Role: Author (Technical note).  
+    Link: [PDF](/papers/Luo_2026_Transient_Themes.pdf)  
+    Abstract: We identify temporary groups of stocks that co-move far more than their long-run peer network predicts, using generalized PCA on factor-model residuals, and track each theme's strength and decay with a two-speed Kalman filter, with a case study of the AI theme in US large caps.
+
 *   "Non-linear Pricing with Resale"  
     Co-authors: Isa E. Hafalir and Hadi Yektas.  
     Status: Working Paper / Research Project.  
