@@ -4,11 +4,11 @@ title: "Bio"
 
 # Donglai Luo
 
-Asia Pacific Exchange (APEX)  
 Ph.D. in Economics, University of Technology Sydney (UTS)  
 
 Email: <span id="contact-email"><noscript><span style="unicode-bidi:bidi-override;direction:rtl;">ua.ude.stu.tneduts<span>&#64;</span>oul.ialgnod</span></noscript></span>  
 GitHub: [github.com/winteraspect](https://github.com/winteraspect)  
+Web: [interbaylab.com](https://interbaylab.com)  
 Location: Singapore / Sydney, Australia  
 
 ---
@@ -19,9 +19,9 @@ Location: Singapore / Sydney, Australia
 
 I am a financial economist and quant researcher working at the intersection of Financial Economics, Market Design, and International Finance. 
 
-Currently, I work at the Asia Pacific Exchange (APEX) in Singapore, focusing on quantitative risk management for exchange-traded financial derivatives. I hold a Ph.D. in Economics from the University of Technology Sydney (UTS) Business School.
+My work focuses on quantitative risk management for exchange-traded financial derivatives. I hold a Ph.D. in Economics from the University of Technology Sydney (UTS) Business School.
 
-Prior to joining APEX, I worked as a Research Associate at the Lee Kuan Yew School of Public Policy, National University of Singapore (NUS) from 2017 to 2022, researching international capital flows, financial contagions, and macroprudential policies. I have also spent time as a Senior Economist at the Royal Institution of Chartered Surveyors (RICS).
+Previously, I worked as a Research Associate at the Lee Kuan Yew School of Public Policy, National University of Singapore (NUS) from 2017 to 2022, researching international capital flows, financial contagions, and macroprudential policies. I have also spent time as a Senior Economist at the Royal Institution of Chartered Surveyors (RICS).
 
 ---
 
