@@ -21,6 +21,9 @@ menu:
     - name: Publications
       url: "publications/"
       weight: 2
+    - name: Work with Me
+      url: "work-with-me/"
+      weight: 3
 
 params:
   description: "Donglai Luo - Financial Economist & Quant Researcher"
